@@ -39,13 +39,13 @@ export function App() {
   };
 
   return (
-    <div>
-      <div>
-        <div>
-          <h1>
+    <div className="min-h-screen bg-slate-950 text-slate-100 py-12 px-4">
+      <div className="max-w-xl mx-auto bg-slate-900 border border-slate-800 rounded-2xl p-6 shadow-xl">
+        <div className="mb-6">
+          <h1 className="text-2xl font-bold tracking-tight text-white">
             Movie Watchlist
           </h1>
-          <p>
+          <p className="text-sm text-slate-400 mt-1">
             Watched/Future Movies.
           </p>
         </div>
