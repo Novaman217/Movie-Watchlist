@@ -1,4 +1,4 @@
-import { Movie } from '../types/movie';
+import type { Movie } from '../types/movie';
 
 interface ListMoviesProps {
   movies: Movie[];
@@ -107,3 +107,4 @@ export function ListMovies({
     </div>
   );
 }
+
